@@ -1,0 +1,26 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [
+    ".astro/types.d.ts",
+    "**/*"
+  ],
+  "exclude": [
+    "dist"
+  ],
+  "compilerOptions": {
+    "paths": {
+      "@layouts/*": [
+        "./src/layouts/*"
+      ],
+      "@layouts": [
+        "./src/layouts"
+      ],
+      "@assets/*": [
+        "./src/assets/*"
+      ],
+      "@assets": [
+        "./src/assets"
+      ],
+    }
+  }
+}
